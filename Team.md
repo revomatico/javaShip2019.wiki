@@ -8,3 +8,4 @@
 - Costin
 - Dan
 - Alex
+- Simona
