@@ -6,3 +6,4 @@
 - Gabriela
 - Andra
 - Costin
+- Dan
