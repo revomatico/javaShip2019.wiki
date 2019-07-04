@@ -1,16 +1,13 @@
-<<<<<<< HEAD
 1. - Ilona
-1. - Dario ------
+1. - Dario
 1. - Stefan
 1. - Calin
 1. - Doru
-=======
 1. Ilona
 1. - Dario
 1. Stefan
 1. Calin
 1. Doru
->>>>>>> 315a82edaa266699feebb5db185b2507c7060274
 1. - Gabriela
 1. - Andra
 1. Costin
