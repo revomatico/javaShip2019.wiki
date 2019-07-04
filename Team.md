@@ -2,3 +2,4 @@
 - Dario
 - Stefan
 - Calin
+- Doru
