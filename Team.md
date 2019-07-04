@@ -8,7 +8,7 @@
 1. Costin
 1. - Dan
 1. - Alex
-1. - Andrei
 1. - Simona
+1. Andrei
 1. - XYZ prima schimbare 16.14
 1. - YYY a doua schimbare 16.23
