@@ -1,8 +1,8 @@
 1. - Ilona
 1. - Dario
-1. - Stefan
-1. - Calin
-1. - Doru
+1. Stefan
+1. Calin
+1. Doru
 1. - Gabriela
 1. - Andra
 1. - Costin
