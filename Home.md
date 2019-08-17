@@ -6,6 +6,7 @@
 - day1 - presentation - https://docs.google.com/presentation/d/1L2GClQclMYMIFVjc-ExlCAliAWJCHzzdHiW0XrFx0YU/edit#slide=id.g2224f02d8c_0_0
 - sources - https://github.com/Revomatico/java-internship-2019
 - wiki - https://github.com/Revomatico/java-internship-2019/wiki
+- internship content - https://github.com/raisercostin/revomatico/wiki
 
 # Sprints
 
